@@ -1,6 +1,6 @@
 ### Hi, I'm Dongwan 👋
 
-I build things with AI coding agents (Claude Code, Antigravity): study automation for Korean university courses, two mobile apps on the way to launch, and quant trading research tools.
+I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps on the way to launch, and quant trading research tools.
 <br><sub>AI 코딩 에이전트로 공부 자동화, 출시 준비 중인 앱 두 개, 퀀트 연구 도구를 만들어요.</sub>
 
 #### Apps in progress <sub>· 출시 준비 중 (source is private, these are showcase pages)</sub>
@@ -74,4 +74,4 @@ My bot for a six-week paper-trading league: AI plans, a Python bot places orders
 </tr>
 </table>
 
-<sub>Built with Claude Code · Antigravity · Expo · Supabase · Python · Playwright</sub>
+<sub>Built with Claude Code · Antigravity · Cursor / Grok Build · Expo · Supabase · Python · Playwright</sub>
