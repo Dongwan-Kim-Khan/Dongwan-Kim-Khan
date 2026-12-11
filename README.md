@@ -1,7 +1,7 @@
 ### Hi, I'm Dongwan 👋
 
-I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps on the way to launch, and quant trading research tools.
-<br><sub>AI 코딩 에이전트로 공부 자동화, 출시 준비 중인 앱 두 개, 퀀트 연구 도구를 만들어요.</sub>
+I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps on the way to launch, quant trading research tools, and a few silly web toys.
+<br><sub>AI 코딩 에이전트로 공부 자동화, 출시 준비 중인 앱 두 개, 퀀트 연구 도구, 그리고 재미로 웹 게임도 만들어요.</sub>
 
 #### Apps in progress <sub>· 출시 준비 중 (source is private, these are showcase pages)</sub>
 
@@ -55,6 +55,25 @@ A browser karaoke for singing what you studied, with live pitch bars and scoring
 </tr>
 </table>
 
+#### Just for fun <sub>· 재미로 만든 것 (open source, 브라우저에서 바로)</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dongwan-kim-khan.github.io/prof-hair/"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/prof-hair/main/assets/readme/hero.webp" width="100%" alt="교수님머리뽑기"></a>
+<b><a href="https://github.com/Dongwan-Kim-Khan/prof-hair">prof-hair · 교수님머리뽑기</a></b><br>
+A 75-second low-poly 3D lecture: pull the professor's hair from the front row without getting caught, then trade it for an A+ or sell it on the campus black market. Three.js, touch and mouse.<br>
+<sub>교수님 몰래 머리카락을 뽑아 A+로 협상하는 75초 웹 게임. <a href="https://dongwan-kim-khan.github.io/prof-hair/">바로 하기</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://halmae-gamsi.pages.dev"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/halmae-gamsi/main/assets/readme/hero.webp" width="100%" alt="할매 감시방"></a>
+<b><a href="https://github.com/Dongwan-Kim-Khan/halmae-gamsi">halmae-gamsi · 할매 감시방</a></b><br>
+A study-watch web app: a foul-mouthed (AI-made) grandma watches you through the laptop camera and scolds you for phones, dozing or leaving your seat. Detection runs in the browser with MediaPipe; no video leaves the device.<br>
+<sub>공부하다 폰 보면 욕하는 할매. <a href="https://halmae-gamsi.pages.dev">바로 혼나기</a></sub>
+</td>
+</tr>
+</table>
+
 #### Quant research <sub>· 퀀트 (open source, not investment advice)</sub>
 
 <table>
@@ -74,4 +93,4 @@ My bot for a six-week paper-trading league: AI plans, a Python bot places orders
 </tr>
 </table>
 
-<sub>Built with Claude Code · Antigravity · Cursor / Grok Build · Expo · Supabase · Python · Playwright</sub>
+<sub>Built with Claude Code · Antigravity · Cursor / Grok Build · Expo · Supabase · Three.js · MediaPipe · Python · Playwright</sub>
