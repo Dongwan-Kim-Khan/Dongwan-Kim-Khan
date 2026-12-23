@@ -1,9 +1,9 @@
 ### Hi, I'm Dongwan 👋
 
-I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps on the way to launch, quant trading research tools, and a few silly web toys.
-<br><sub>AI 코딩 에이전트로 공부 자동화, 출시 준비 중인 앱 두 개, 퀀트 연구 도구, 그리고 재미로 웹 게임도 만들어요.</sub>
+I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps ([On Your Times](https://apps.apple.com/kr/app/on-your-times/id6832809731) is live on the App Store, HalfCourt is on the way), quant trading research tools, and a few silly web toys.
+<br><sub>AI 코딩 에이전트로 공부 자동화, 앱 두 개(<a href="https://apps.apple.com/kr/app/on-your-times/id6832809731">On Your Times</a>는 App Store 출시, 하프코트는 출시 준비 중), 퀀트 연구 도구, 그리고 재미로 웹 게임도 만들어요.</sub>
 
-#### Apps in progress <sub>· 출시 준비 중 (source is private, these are showcase pages)</sub>
+#### Apps <sub>· 앱 (source is private, these are showcase pages)</sub>
 
 <table>
 <tr>
@@ -11,13 +11,13 @@ I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now 
 <a href="https://github.com/Dongwan-Kim-Khan/halfcourt"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/halfcourt/main/assets/readme/hero.svg" width="100%" alt="HalfCourt"></a>
 <b><a href="https://github.com/Dongwan-Kim-Khan/halfcourt">HalfCourt · 하프코트</a></b><br>
 Log pickup basketball games at Seoul outdoor courts; wins build each court's ranking. Expo, Supabase, a hand-drawn Skia vector map.<br>
-<sub>동네 농구장에서 뛴 픽업 게임을 기록하면 코트 순위가 돼요.</sub>
+<sub>동네 농구장에서 뛴 픽업 게임을 기록하면 코트 순위가 돼요. (출시 준비 중)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Dongwan-Kim-Khan/on-your-times"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/on-your-times/main/assets/readme/hero.svg" width="100%" alt="On Your Times"></a>
 <b><a href="https://github.com/Dongwan-Kim-Khan/on-your-times">On Your Times</a></b><br>
 Turn a photo and a few notes into a newspaper front page. The model writes in newspaper style; facts come only from your notes.<br>
-<sub>사진 한 장과 취재 메모로 오늘의 신문 1면을 만들어요.</sub>
+<sub>사진 한 장과 취재 메모로 오늘의 신문 1면을 만들어요. <a href="https://apps.apple.com/kr/app/on-your-times/id6832809731">App Store에서 받기</a></sub>
 </td>
 </tr>
 </table>
