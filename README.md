@@ -1,6 +1,6 @@
 ### Hi, I'm Dongwan 👋
 
-I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps ([On Your Times](https://apps.apple.com/kr/app/on-your-times/id6832809731) is live on the App Store, HalfCourt is on the way), quant trading research tools, a [dictionary of 1,200+ Korean memes](https://yeomimda.pages.dev), and a few silly web toys.
+I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps ([On Your Times](https://apps.apple.com/kr/app/on-your-times/id6832809731) is live on the App Store, HalfCourt is on the way), quant trading research tools, a [dictionary of 2,000+ Korean memes](https://yeomimda.pages.dev), and a few silly web toys.
 <br><sub>AI 코딩 에이전트로 공부 자동화, 앱 두 개(<a href="https://apps.apple.com/kr/app/on-your-times/id6832809731">On Your Times</a>는 App Store 출시, 하프코트는 출시 준비 중), 퀀트 연구 도구, <a href="https://yeomimda.pages.dev">밈 사전</a>, 그리고 재미로 웹 게임도 만들어요.</sub>
 
 #### Apps <sub>· 앱 (source is private, these are showcase pages)</sub>
@@ -31,7 +31,7 @@ Turn a photo and a few notes into a newspaper front page. The model writes in ne
 </td>
 <td width="50%" valign="middle">
 <b><a href="https://github.com/Dongwan-Kim-Khan/yeomimda">yeomimda · 여밈다</a></b><br>
-A dictionary of 1,200+ Korean memes: what each one means, where it came from, the original, and when to use it. Search it in the browser, or give it to your AI agent as a Claude Code skill or an MCP server and ask for a meme that fits the scene.<br>
+A dictionary of 2,000+ Korean memes: what each one means, where it came from, the original, and when to use it. Search it in the browser, or give it to your AI agent as a Claude Code skill or an MCP server and ask for a meme that fits the scene.<br>
 <sub>유행어나 짤 이름을 치면 뜻·유래·원본·쓰는 법이 나오는 밈 사전. <a href="https://yeomimda.pages.dev">바로 찾아보기</a></sub>
 </td>
 </tr>
