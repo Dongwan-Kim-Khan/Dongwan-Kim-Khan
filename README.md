@@ -80,7 +80,7 @@ A browser karaoke for singing what you studied, with live pitch bars and scoring
 <td width="50%" valign="middle">
 <b><a href="https://github.com/Dongwan-Kim-Khan/korean-commute-simulator">korean-commute-simulator · 뒤로 좀 들어가세요</a></b><br>
 A first-person 3D brawler about getting home from work in Korea: five evenings, 68 kinds of commute villains, and an endless last train with 21 bosses. No model files, every person and building is made in code. Three.js, TypeScript.<br>
-<sub>퇴근길 빌런들 참교육하고 집에 가는 1인칭 3D 게임. <a href="https://korean-commute-simulator.pages.dev">바로 퇴근하기</a> (노트북에서만)</sub>
+<sub>퇴근길 빌런들 참교육하고 집에 가는 1인칭 3D 게임. <a href="https://korean-commute-simulator.pages.dev">바로 퇴근하기</a></sub>
 </td>
 </tr>
 <tr>
