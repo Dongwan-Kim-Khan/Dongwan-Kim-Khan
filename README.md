@@ -1,7 +1,24 @@
 ### Hi, I'm Dongwan 👋
 
-I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): study automation for Korean university courses, two mobile apps ([On Your Times](https://apps.apple.com/kr/app/on-your-times/id6832809731) is live on the App Store, HalfCourt is on the way), quant trading research tools, a [dictionary of 2,000+ Korean memes](https://yeomimda.pages.dev), and a few silly web toys.
-<br><sub>AI 코딩 에이전트로 공부 자동화, 앱 두 개(<a href="https://apps.apple.com/kr/app/on-your-times/id6832809731">On Your Times</a>는 App Store 출시, 하프코트는 출시 준비 중), 퀀트 연구 도구, <a href="https://yeomimda.pages.dev">밈 사전</a>, 그리고 재미로 웹 게임도 만들어요.</sub>
+I build things with AI coding agents (Claude Code, Antigravity, and Cursor, now Grok Build): [EMH](https://openemh.pages.dev), a site that puts US company filings into plain Korean, study automation for Korean university courses, two mobile apps ([On Your Times](https://apps.apple.com/kr/app/on-your-times/id6832809731) is live on the App Store, HalfCourt is on the way), quant trading research tools, a [dictionary of 2,000+ Korean memes](https://yeomimda.pages.dev), and a few silly web toys.
+<br><sub>AI 코딩 에이전트로 미국 기업 공시를 한국어로 풀어 주는 <a href="https://openemh.pages.dev">EMH</a>, 공부 자동화, 앱 두 개(<a href="https://apps.apple.com/kr/app/on-your-times/id6832809731">On Your Times</a>는 App Store 출시, 하프코트는 출시 준비 중), 퀀트 연구 도구, <a href="https://yeomimda.pages.dev">밈 사전</a>, 그리고 재미로 웹 게임도 만들어요.</sub>
+
+**[Portfolio](https://dongwan-zip.pages.dev/portfolio/?lang=en)** ([한국어](https://dongwan-zip.pages.dev/portfolio/?lang=ko)) · [Instagram](https://www.instagram.com/dongwan.zip/) · [LinkedIn](https://www.linkedin.com/in/dongwan-kim-ku/)
+
+#### US company filings <sub>· 미국 기업 공시 (source is private, the site is open to everyone)</sub>
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://openemh.pages.dev"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/Dongwan-Kim-Khan/main/assets/emh.png" width="100%" alt="EMH"></a>
+</td>
+<td width="50%" valign="middle">
+<b><a href="https://openemh.pages.dev">EMH</a></b><br>
+Filings from 508 US companies, one plain Korean line each, linked to the sentence it came from. Also tracks insider share sales, board members, lobbying spend and the deals between AI companies. Mistakes go in a public <a href="https://openemh.pages.dev/about/corrections/">corrections log</a>.<br>
+<sub>미국 기업 508곳의 공시를 한국어 한 줄로 풀어 쓴 사이트. 임원이 판 주식, 이사회, 로비 기록까지 원문 링크와 함께 보여 줘요. <a href="https://openemh.pages.dev">미국 기업 찾아보기</a></sub>
+</td>
+</tr>
+</table>
 
 #### Apps <sub>· 앱 (source is private, these are showcase pages)</sub>
 
@@ -64,8 +81,8 @@ The agent skills I use every week: lecture notes grounded in recordings, a law-c
 <td width="50%" valign="top">
 <a href="https://github.com/Dongwan-Kim-Khan/aplus-noraebang"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/aplus-noraebang/main/assets/readme/hero.svg" width="100%" alt="aplus-noraebang"></a>
 <b><a href="https://github.com/Dongwan-Kim-Khan/aplus-noraebang">aplus-noraebang · 에쁠노래방</a></b><br>
-A browser karaoke for singing what you studied, with live pitch bars and scoring. Installs as a home-screen app.<br>
-<sub>공부한 걸 노래로 부르는 브라우저 노래방.</sub>
+A browser karaoke for singing what you studied, with live pitch bars and scoring. Class mode turns scoring off: the original sings a line, then the whole class repeats it. Installs as a home-screen app.<br>
+<sub>공부한 걸 노래로 부르는 브라우저 노래방. 반 전체가 따라 부르는 수업 모드도 있어요. <a href="https://aplus-noraebang-v2.pages.dev">바로 부르기</a></sub>
 </td>
 </tr>
 </table>
@@ -95,6 +112,20 @@ A 75-second low-poly 3D lecture: pull the professor's hair from the front row wi
 <b><a href="https://github.com/Dongwan-Kim-Khan/halmae-gamsi">halmae-gamsi · 할매 감시방</a></b><br>
 A study-watch web app: a foul-mouthed (AI-made) grandma watches you through the laptop camera and scolds you for phones, dozing or leaving your seat. Detection runs in the browser with MediaPipe; no video leaves the device.<br>
 <sub>공부하다 폰 보면 욕하는 할매. <a href="https://halmae-gamsi.pages.dev">바로 혼나기</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dantok-recap.pages.dev"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/Dongwan-Kim-Khan/main/assets/dantok-recap.png" width="100%" alt="단톡방 결산 2026"></a>
+<b><a href="https://dantok-recap.pages.dev">Group Chat Recap 2026 · 단톡방 결산</a></b><br>
+Drop in a KakaoTalk chat export and get your group chat's year as recap cards, with an awards show at the end. In Korean, site only.<br>
+<sub>카톡 대화 파일 하나로 우리 단톡방 1년을 결산해 주는 사이트. <a href="https://dantok-recap.pages.dev">우리 방 결산 보기</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Dongwan-Kim-Khan/prompt-responsibly"><img src="https://raw.githubusercontent.com/Dongwan-Kim-Khan/prompt-responsibly/main/docs/demo.gif" width="100%" alt="Prompt Responsibly"></a>
+<b><a href="https://github.com/Dongwan-Kim-Khan/prompt-responsibly">prompt-responsibly</a></b><br>
+Korean online games tell you every hour how long you've been playing. This does the same for AI. Browser extension and Claude Code plugin, 14 languages.<br>
+<sub>게임이 한 시간마다 띄우는 '과도한 게임이용은…' 안내를 AI에도 띄워 줘요.</sub>
 </td>
 </tr>
 </table>
